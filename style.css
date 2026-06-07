@@ -1,0 +1,296 @@
+* {
+    padding: 0;
+    margin: 0;
+    background-color: darkgray;
+}
+
+.one {
+    background-color: black;
+    width: 100%;
+    height: 300px;
+}
+
+.one h1 {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    background-color: black;
+    padding-top: 15px;
+    text-align:center;
+}
+
+.one span {
+    font-style: oblique;
+    color: red;
+    background-color: black;
+}
+
+.intro {
+    background-color: black;
+    color: red;
+    font-size: 22px;
+    padding-top: 20px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+}
+
+.intro1 {
+    background-color: black;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding-top: 25px;
+    text-align: center;
+    word-spacing: 1px;
+    letter-spacing: 1px;
+}
+
+.btno {
+    background-color: red;
+    color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    padding: 10px 25px;
+    border: 1px solid;
+    border-radius: 20px;
+    margin: 50px 600px;
+}
+
+hr {
+    border-color: white;
+    width: 100%;
+    height: 5px;
+    background-color:darkgray;
+}
+
+.two {
+    width: 100%;
+    height: 300px;
+    background-color: black;
+}
+
+.two h2 {
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-size: 30px;
+    padding-top: 20px;
+    text-align: center;
+    background-color: black;
+}
+
+.two span {
+    background-color: black;
+    color: red;
+    font-style: oblique;
+    font-size: 30px;
+}
+
+.two p {
+    background-color: black;
+    color: white;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    padding-top: 35px;
+    text-align: center;
+    word-spacing: 2px;
+    letter-spacing: 1px;
+}
+
+hr {
+    border-color: white;
+    width: 100%;
+    height: 5px;
+    background-color:darkgray;
+}
+
+.three {
+    background-color: black;
+    width: 100%;
+    height: 1100px;
+}
+
+.three h2 {
+    background-color: black;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+   padding-top: 30px;
+   text-align: center;
+}
+
+.three span {
+    color: red;
+    background-color: black;
+    font-style: oblique;
+}
+
+.three1 {
+    width: 400px;
+    height: 400px;
+    background-color: darkgray;
+    margin: 50px 80px;
+    border: 5px solid;
+    border-color: red;
+    border-radius: 50px;
+}
+
+.three1 h2 {
+    color: black;
+    background-color: darkgrey;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    font-style: oblique;
+    font-weight: 700;
+    padding-top: 40px;
+    border-radius: 50px;
+}
+
+.three p {
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 40px 12px;
+}
+
+.three img {
+    border-radius: 50%;
+    width: 200px;
+    height: 150px;
+    margin-bottom: 60px;
+    margin-left: 80px;
+}
+
+.three2 {
+    width: 400px;
+    height: 450px;
+    background-color: darkgray;
+    margin: 50px 40px;
+    border: 5px solid;
+    border-color: red;
+    border-radius: 50px;
+    display: inline block;
+    margin-left: 850px;
+}
+
+.three2 h2 {
+    color: black;
+    background-color: darkgrey;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    font-style: oblique;
+    font-weight: 700;
+    padding-top: 40px;
+    border-radius: 50px;
+}
+
+.three2 p {
+    color: red;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 40px 12px;
+}
+
+.three2 img {
+    border-radius: 50%;
+    width: 200px;
+    height: 150px;
+    margin-left: 90px;
+}
+
+hr {
+    border-color: white;
+    width: 100%;
+    height: 5px;
+    background-color:darkgray;
+}
+
+.four {
+    background-color: black;
+    width: 100%;
+    height: 450px;
+}
+
+.four h2 {
+    background-color: black;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+   padding-top: 30px;
+   text-align: center;
+}
+
+.four span {
+    color: red;
+    background-color: black;
+    font-style: oblique;
+}
+
+.four form {
+    background-color: black;
+    margin: 40px 41%;
+}
+
+#input {
+    background-color: red;
+    color: rgb(8, 8, 8);
+    padding: 15px 35px;
+    border-radius: 25px;
+    border: 1px solid;
+}
+
+#input1 {
+    background-color: red;
+    color: rgb(8, 8, 8);
+    padding: 15px 35px;
+    border-radius: 25px;
+    border: 1px solid;
+    margin-top: 15px;
+}
+
+#input2 {
+    background-color: red;
+    color: rgb(8, 8, 8);
+    padding: 15px 35px;
+    border-radius: 25px;
+    border: 1px solid;
+    margin-top: 15px;
+}
+
+.four button {
+    background-color: darkgrey;
+    color: white;
+    padding: 10px 25px;
+    margin: 15px 45%;
+    border-radius: 50px;
+    border: 1px solid;
+}
+
+hr {
+    border-color: white;
+    width: 100%;
+    height: 5px;
+    background-color:darkgray;
+}
+
+.five {
+   background-color: black;
+    width: 100%;
+    height: 100px;
+}
+
+.five p {
+    background-color: black;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 35px 31%;
+}
